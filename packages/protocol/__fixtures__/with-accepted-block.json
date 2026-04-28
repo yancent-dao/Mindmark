@@ -1,0 +1,51 @@
+{
+  "id": "doc-with-accepted",
+  "meta": [
+    {
+      "key": "audience",
+      "label": "目标读者",
+      "value": "技术管理者",
+      "origin": "user"
+    },
+    {
+      "key": "tone",
+      "label": "风格基调",
+      "value": "专业、克制",
+      "origin": "ai-accepted",
+      "proposedBy": "onboarding"
+    }
+  ],
+  "outline": [],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "heading",
+      "content": "# AI 协作",
+      "origin": "user",
+      "sectionId": "default"
+    },
+    {
+      "id": "blk-2",
+      "type": "paragraph",
+      "content": "用户写的引言。",
+      "origin": "user",
+      "sectionId": "default"
+    },
+    {
+      "id": "blk-3",
+      "type": "paragraph",
+      "content": "AI 续写并被采纳的段落。",
+      "origin": "ai-accepted",
+      "sectionId": "default",
+      "aiContext": {
+        "prompt": "continue intro",
+        "modelId": "anthropic/claude-sonnet-4.6",
+        "generatedAt": 1714032000000
+      }
+    }
+  ],
+  "references": [],
+  "excludedMetaKeys": [],
+  "createdAt": 1714032000000,
+  "updatedAt": 1714115400000
+}

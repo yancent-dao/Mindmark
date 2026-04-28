@@ -1,0 +1,32 @@
+{
+  "id": "doc-minimal-blog",
+  "meta": [
+    {
+      "key": "audience",
+      "label": "目标读者",
+      "value": "开发者",
+      "origin": "user"
+    }
+  ],
+  "outline": [],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "heading",
+      "content": "# Hello",
+      "origin": "user",
+      "sectionId": "default"
+    },
+    {
+      "id": "blk-2",
+      "type": "paragraph",
+      "content": "First paragraph.",
+      "origin": "user",
+      "sectionId": "default"
+    }
+  ],
+  "references": [],
+  "excludedMetaKeys": [],
+  "createdAt": 1714032000000,
+  "updatedAt": 1714032000000
+}

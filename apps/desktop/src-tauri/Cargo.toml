@@ -1,0 +1,20 @@
+[package]
+name = "mindmark-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "mindmark_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "mindmark-desktop"
+path = "src/main.rs"
+
+[dependencies]
+# Tauri 2 + plugins added in P6 (Tauri integration)
+
+[dev-dependencies]
+tempfile = "3.13"

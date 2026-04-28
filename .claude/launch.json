@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "editor-ui",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@mindmark/editor-ui", "dev"],
+      "port": 5173
+    }
+  ]
+}

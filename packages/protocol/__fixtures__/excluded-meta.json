@@ -1,0 +1,25 @@
+{
+  "id": "doc-excluded-meta",
+  "meta": [
+    {
+      "key": "audience",
+      "label": "目标读者",
+      "value": "通用",
+      "origin": "user"
+    }
+  ],
+  "outline": [],
+  "blocks": [
+    {
+      "id": "blk-1",
+      "type": "paragraph",
+      "content": "Body.",
+      "origin": "user",
+      "sectionId": "default"
+    }
+  ],
+  "references": [],
+  "excludedMetaKeys": ["emotional_tone", "data_sourcing"],
+  "createdAt": 1714032000000,
+  "updatedAt": 1714032000000
+}

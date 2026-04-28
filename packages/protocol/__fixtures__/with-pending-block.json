@@ -1,0 +1,30 @@
+{
+  "id": "doc-with-pending",
+  "meta": [],
+  "outline": [],
+  "blocks": [
+    {
+      "id": "blk-user-1",
+      "type": "paragraph",
+      "content": "User wrote this.",
+      "origin": "user",
+      "sectionId": "default"
+    },
+    {
+      "id": "blk-pending-1",
+      "type": "paragraph",
+      "content": "AI proposed this — not yet accepted.",
+      "origin": "ai-pending",
+      "sectionId": "default",
+      "aiContext": {
+        "prompt": "continue",
+        "modelId": "anthropic/claude-sonnet-4.6",
+        "generatedAt": 1714032000000
+      }
+    }
+  ],
+  "references": [],
+  "excludedMetaKeys": [],
+  "createdAt": 1714032000000,
+  "updatedAt": 1714032000000
+}

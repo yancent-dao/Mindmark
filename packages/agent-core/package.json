@@ -1,0 +1,35 @@
+{
+  "name": "@mindmark/agent-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b",
+    "lint": "echo 'lint placeholder'",
+    "clean": "rm -rf dist *.tsbuildinfo .turbo"
+  },
+  "dependencies": {
+    "@mindmark/protocol": "workspace:*",
+    "js-yaml": "^4.1.0",
+    "remark-parse": "^11.0.0",
+    "remark-stringify": "^11.0.0",
+    "unified": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^22.10.1",
+    "fast-check": "^3.23.1",
+    "msw": "^2.6.6",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}
